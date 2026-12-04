@@ -1,0 +1,22 @@
+Team contributions
+
+Albert Hynes
+  - Came up with the original idea of using Zodiac via the first paper
+  - Set up the VM Zodiac ran in, and ran Zodiac's crawling and rule mining for the Azure resources
+  - Ran the Qwen3.8-27B experiments (poc/results/qwen-high, qwen-default)
+  - Wrote much of the report (overview, related work, design, analysis, abstract, conclusions) and made the process table and results table layout
+  - Made the first draft of the poster, including many of the visuals
+
+Oscar Capraro
+  - Wrote the original RAG proof of concept
+  - Added Codex CLI support to the generation pipeline
+  - Did the first GPT-6.1 Sol run
+  - Wrote the legal and ethical considerations sections of the report
+  - Polished the poster, and added missing detail to the results section
+
+Carter Ptak
+  - Wrote the generation and evaluation pipeline (rule loading and retrieval, using GCCIS and Claude models, grading with Checkov, core check scoring, running terraform plan)
+  - Labeled 65 Checkov checks
+  - Selected the models used based on benchmarks and access
+  - Ran both the Claude Opus 5.5 and GPT-6.1-Sol (corrected reasoning) experiments, and rescored the Qwen runs
+  - Wrote the README.TXT, added the results to the report, and wrote the ISC2 ethics section
